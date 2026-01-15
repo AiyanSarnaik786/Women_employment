@@ -1,0 +1,64 @@
+<head>
+    <title>Women Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fde2e4;
+        }
+
+        .card {
+            background: white;
+            width: 400px;
+            margin: 60px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #e75480;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #e75480;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d6456d;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Women Registration</h2>
+    <form method="post">
+        {% csrf_token %}
+        <input name="name" placeholder="Full Name" required>
+        <input name="age" placeholder="Age" required>
+        <input name="qualification" placeholder="Qualification (Degree / Diploma / 10+2)" required>
+        <input name="skills" placeholder="Skills" required>
+        <input name="location" placeholder="Location" required>
+        <input name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
